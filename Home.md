@@ -1,11 +1,11 @@
 * ## Convention Store Testing
 
-  - ### Test Scenarios
+  ### Test Scenarios
 
 * ## Express Checkout Order Testing
 
-  - ### Test Scenarios
+  ### Test Scenarios
 
 * ## Registration Testing
 
-  - ### Test Scenarios 
+  ### Test Scenarios 
