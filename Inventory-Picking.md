@@ -22,45 +22,45 @@ When an order is Posted, The criteria above is used to determine what Tier and C
 
 * If the order is Criteria 1 or 2, 
 
-  – The DS rep will make a determination to pull the products themselves or hands it to a distribution employee.
+  - The DS rep will make a determination to pull the products themselves or hands it to a distribution employee.
 
-  – In IDM, we show a form when the order is posted (not a dialog so it can stay up even if they move on to another distributor). 
+  - In IDM, we show a form when the order is posted (not a dialog so it can stay up even if they move on to another distributor). 
 
-  – The form will show the DistID, Name, OrderID, LP Total, and Post Amount and then show them two buttons. 
+  - The form will show the DistID, Name, OrderID, LP Total, and Post Amount and then show them two buttons. 
 
-    ∗ The first button says "I gave the distributor their product". 
+    - The first button says "I gave the distributor their product". 
 
-    ∗ The second button says, "I gave an order picker the invoice". 
+    - The second button says, "I gave an order picker the invoice". 
 
-    ∗ When they click on either button, we set the order to "Shipped' and give it a Ship Date. 
+    - When they click on either button, we set the order to "Shipped' and give it a Ship Date. 
 
-    ∗ We also need to somehow store which option they chose (another table maybe? Dave, Martin, and Andy to figure that out)
+    - We also need to somehow store which option they chose (another table maybe? Dave, Martin, and Andy to figure that out)
 
 * If the order is Criteria 3 or 4,
 
-  – we leave the order in Posted status and don't prompt them for anything. 
+  - we leave the order in Posted status and don't prompt them for anything. 
 
-  – The rep hands the invoice to a runner and lets the distributor know that the runner will get their products and meet them at the table 
+  - The rep hands the invoice to a runner and lets the distributor know that the runner will get their products and meet them at the table 
 
-    ∗ (if it's criteria 4, we may ask them to come back at a different time). 
+    - (if it's criteria 4, we may ask them to come back at a different time). 
 
-  – When the runner brings them the product, they will mark the order as shipped either using an iTouch or using a scanner with a computer or thin client that's set up at the table.
+  - When the runner brings them the product, they will mark the order as shipped either using an iTouch or using a scanner with a computer or thin client that's set up at the table.
 
 ### Reporting set up by IT: 
 
 * We need to provide a report that shows all orders in Posted status with 
 
-  – the DistID, 
+  - the DistID, 
 
-  – Name, 
+  - Name, 
 
-  – OrderID, 
+  - OrderID, 
 
-  – Bill Country, 
+  - Bill Country, 
 
-  – Order Total, 
+  - Order Total, 
 
-  – PostedDate 
+  - PostedDate 
 
 * We need to provide a report that shows the products most ordered to determine if we need to move products to different tiers
 
