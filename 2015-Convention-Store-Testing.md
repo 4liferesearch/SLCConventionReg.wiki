@@ -50,8 +50,21 @@ ______
 
 * Ryan G./Jaime P. 
 
-  – Provide Store agents, customers, cashboxes, price lists, reconciliation procedure 
+  – Provide Store agents, 
+
+  - customers, 
+
+  - cashboxes, 
+
+  - price lists, 
+
+  - reconciliation procedure 
 
 * Jarrod P./ Jerry T./Lynn N. 
 
   – Bring iPods you have in your hands, laptop to monitor inventory on the fly 
+
+* Ty
+  - Pickup Table names (numbers) that can be chosen by reps
+
+    * PU 1--5
