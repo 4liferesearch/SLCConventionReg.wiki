@@ -6,7 +6,7 @@
 
   ### [Test Scenarios](Express Test Scenarios)
 
-* ## [Registration Testing](2015 Registration Testing Test Onsite Convention Registration)
+* ## [Registration Testing](2015 Registration Testing)
 
   ### [Test Scenarios](Registration Test Scenarios) 
 
