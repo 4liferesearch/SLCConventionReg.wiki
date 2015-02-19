@@ -1,6 +1,6 @@
 ### There are 3 Inventory Tiers (Physical Locations in which inventory can be pulled): 
 
-* Tier 1: Physically located inside of each U (Cell) that containes 16 computers and DS reps 
+* Tier 1: Physically located inside of each U (Cell) that contains 12 computers and DS reps 
 
 * Tier 2: Physically located outside of the U but two U's share one Tier 2 location. Tier 2 may contain the same inventory as Tier 1 - Jerry and Jarrod will decide that. 
 
