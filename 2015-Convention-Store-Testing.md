@@ -50,7 +50,9 @@ ______
 
 * Ryan G./Jaime P. 
 
-  - Provide Store agents, 
+  - Provide Store agents,
+  
+  - Set up zones, bins & assign products to those zones and bins 
 
   - customers, 
 
