@@ -31,6 +31,8 @@ ______
 
    – Laptop to simulate BU scenario if we lose iPod Touches 
 
+  - Printer name that can be chosen by reps
+
 * Heather J.
 
   – Have products in place with prices and starting counts.
