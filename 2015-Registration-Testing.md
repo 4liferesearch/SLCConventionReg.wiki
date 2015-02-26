@@ -12,6 +12,13 @@ Attending: Ty, Andy, Rick, Mike, Doug, Ryan, Jaime, Lori
 
 Roles:
 
-Rick E. –Setup: Convert the Store setups to registration stations -Test Area Hardware Setup needs to including both thin clients and Laptops, actual registration printers, use the desk to simulate walk in registration with terminal for Direct data entry by the distributors. 
+Rick E. 
+  - Setup: Convert the Store setups to registration stations 
+  - Test Area Hardware Setup needs to including both thin clients and Laptops, actual registration printers, 
+    - use the desk to simulate walk in registration with terminal for Direct data entry by the distributors. 
 
-Mike S. – Simulate network, observe, be aware of potential latency issues we may see during convention Andrew W. – Have completed web services in place for Orchid, iPod Touch for bar code readability Testing
+Mike S. 
+  - Simulate network, observe, be aware of potential latency issues we may see during convention 
+
+Andrew W. 
+  - Have completed web services in place for Orchid, iPod Touch for bar code readability Testing
