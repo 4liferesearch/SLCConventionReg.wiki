@@ -81,3 +81,7 @@
 * ### Reconcile cash drawer 
 
 * ### Anything anyone else wants to test 
+
+* ### Club 250 Sunglasses 
+
+* ### TF T-shirt promotiomn
