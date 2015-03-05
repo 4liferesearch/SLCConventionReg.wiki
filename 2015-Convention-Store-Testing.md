@@ -29,7 +29,7 @@ ______
 
   - Setup PU printer with actual drivers, 
 
-  - Laptop to simulate BU scenario if we lose iPod Touches 
+  - Laptop to simulate backup scenario if we lose iPod Touches 
 
   - Set printer names up - intuitive so they are understood by reps
 
