@@ -43,7 +43,8 @@ ______
 
 * Mike S. 
 
-  - Simulate network including Red and Blue wireless, switches and firewall, use actual convention IP ranges. 
+  - Simulate network including Red and Blue wireless, 
+    - switches and firewall, use actual convention IP ranges. 
 
 * Andrew W. 
 
