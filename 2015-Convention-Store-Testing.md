@@ -1,10 +1,10 @@
 Test Store Ordering through Pickup – Emphasis on IDM (Web Testing and Registration Testing the following week) 
 
-Date: Thursday September 5th 
+Date: March 13th 
 
 Time: 10AM 
 
-Location: South Jordan Building in the Old Training Room 
+Location: HQ back warehouse 
 
 Attending: Ty, Andy, Rick, Mike, Jaime, Ryan, Ross (provide Store Associates for testing), Jarrod, Jerry, Heather and Dustin (This list is not limiting-Bring who you need) 
 ______
@@ -46,13 +46,14 @@ ______
   - Simulate network including Red and Blue wireless, switches and firewall, use actual convention IP ranges. 
 
 * Andrew W. 
-  - Pin PU Web Portal ready with user access ready to go, 
 
-  - have cashbox number range ready to go (1-100)
+  - Have cashbox number range ready to go (1-100)
 
   - Add user key to table for convention setup
   
-  - work with martin to have products assigned to zones and bins
+  - Work with Martin (Jarrod/Jerry/Lynn) to have products assigned to zones and bins
+    
+    - Invoices include : zone, bin PU table info
 
 * Ryan/Ross/Jaime P. 
 
