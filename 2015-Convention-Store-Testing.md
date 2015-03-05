@@ -55,6 +55,8 @@ ______
     
     - Invoices include : zone, bin PU table info
 
+  - Enable free and discounted shipping
+
 * Ryan/Ross/Jaime P. 
 
   - Provide Store customer/agents (list of participants due to Ty, Rick and Andy by Monday 9th),
