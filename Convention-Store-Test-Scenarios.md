@@ -72,6 +72,10 @@
 
 * ### Anything anyone else wants to test 
 
-* ### Club 250 Sunglasses 
+* ### Club 250 Sunglasses
+  
+  - test multiples (i.e. 750 LP = 3 sunglasses) 
 
-* ### TF T-shirt promotiomn
+* ### TF T-shirt promotion
+
+  - only one per distributor
