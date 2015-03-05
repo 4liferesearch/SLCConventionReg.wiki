@@ -6,7 +6,7 @@ Time: 10AM
 
 Location: South Jordan Building in the Old Training Room 
 
-Attending: Ty, Andy, Rick, Jason, Jarrod, Jerry, Heather and Keith (Inventory Control), Lynn Nate, Nelson, Jake, Jon (Jaime, Ryan Optional) 
+Attending: Ty, Andy, Rick, Jason, Jarrod, Jerry, Heather and Keith (Inventory Control), Lynn, Nate, Nelson, Jake, Jon (Jaime, Ryan Optional) 
 ___
 ### Roles: 
 

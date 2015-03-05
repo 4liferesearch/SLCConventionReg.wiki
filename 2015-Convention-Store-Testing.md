@@ -25,7 +25,7 @@ ______
 
      - PU Table 
 
-  - Have events warehouse and program access enable for those involved in the test (updated by 11th - dependent on Ross submitting list on 9th)
+  - Have events warehouse and program access enabled for those involved in the test (updated by 11th - dependent on Ross submitting list on 9th)
 
   - Setup PU printer with actual drivers, 
 
@@ -54,13 +54,13 @@ ______
   
   - Work with Martin (Jarrod/Jerry/Lynn) to have products assigned to zones and bins
     
-    - Invoices include : zone, bin PU table info
+    - Invoices include: zone, bin PU table info
 
   - Enable free and discounted shipping
 
 * Ryan/Ross/Jaime P. 
 
-  - Provide Store customer/agents (list of participants due to Ty, Rick and Andy by Monday 9th),
+  - Provide Store customer/agents (list of participants due to Ty, Rick, and Andy by Monday 9th),
   
   - Cash boxes with cash 
 
