@@ -12,6 +12,8 @@
 
   - Research already picked up order, have someone go to PU to try and get the order a second time. 
 
+  - Check printed invoice for bin location/tier info/zone info/pickup table info
+
 * ### Credit Card Order transaction from order to P/U, 
 
   - order packs, 
@@ -24,6 +26,9 @@
 
   - Research already picked up order. 
 
+  - Check printed invoice for bin location/tier info/zone info/pickup table info
+
+
 * ### Credit Card combined with AR Order transaction from order to P/U, 
 
   - order 12 packs, 
@@ -34,19 +39,22 @@
 
   - Research already picked up order. 
 
+  - Check printed invoice for bin location/tier info/zone info/pickup table info
+
+
 * ### Cash transaction from order to P/U, 
 
-  - order single item products, 
+  - order packs 
 
   - Inventory levels set and watched for decrement, 
 
   - watch rounding, 
 
-  - directed to redline, 
-
   - iPod touch used. 
 
   - Research already picked up order.
+
+  - Check printed invoice for bin location/tier info/zone info/pickup table info
 
 * ### Simulate Red Network Failure w/o notice (Mike) 
 
