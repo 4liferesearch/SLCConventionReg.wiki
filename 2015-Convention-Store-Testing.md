@@ -11,9 +11,11 @@ ______
 ## Roles: 
 * Rick E.
  
-   -  Store Setup: 2 full stations 
+   - Store Setup: 2 full sales stations
 
-   - Test Area Hardware Setup including thin clients, scanners, swipes, actual sales station printers (configured   through the network, setup as convention), 
+   - 2 full registration stations with thin clients
+
+   - Test Area Hardware Setup including thin clients, swipes, actual sales station printers (configured through the network, setup as convention), 
 
    - Monitors w/Labels specifying:
 
@@ -21,17 +23,17 @@ ______
 
      - printer ID 
 
-     -  PU Table 
+     - PU Table 
 
-  - Have events warehouse and program access enable for those involved in the test, 
-
-  - have a few test badges w/ barcode PU Area 
+  - Have events warehouse and program access enable for those involved in the test (updated by 11th - dependent on Ross submitting list on 9th)
 
   - Setup PU printer with actual drivers, 
 
   - Laptop to simulate BU scenario if we lose iPod Touches 
 
-  - Printer name that can be chosen by reps
+  - Set printer names up - intuitive so they are understood by reps
+
+  - iPod Touches with P/U App installed
 
 * Heather J.
 
@@ -44,27 +46,29 @@ ______
   - Simulate network including Red and Blue wireless, switches and firewall, use actual convention IP ranges. 
 
 * Andrew W. 
-  - iPod Touches with P/U App installed, Pin PU Web Portal ready with user access ready to go, have cashbox number range ready to go (1-100), Inventory pull setup to use red and blue bins
+  - Pin PU Web Portal ready with user access ready to go, 
+
+  - have cashbox number range ready to go (1-100)
 
   - Add user key to table for convention setup
-
-* Ryan G./Jaime P. 
-
-  - Provide Store agents,
   
-  - Set up zones, bins & assign products to those zones and bins 
+  - work with martin to have products assigned to zones and bins
 
-  - customers, 
+* Ryan/Ross/Jaime P. 
 
-  - cashboxes, 
+  - Provide Store customer/agents (list of participants due to Ty, Rick and Andy by Monday 9th),
+  
+  - Cash boxes with cash 
 
-  - price lists, 
+  - Price lists 
 
-  - reconciliation procedure 
+  - Defined reconciliation procedure 
 
 * Jarrod P./ Jerry T./Lynn N. 
 
-  - Bring iPods you have in your hands, laptop to monitor inventory on the fly 
+  - Laptop to monitor inventory on the fly 
+
+  - Zone/Bin information provided to Andy
 
 * Ty
   - Pickup Table names (numbers) that can be chosen by reps
