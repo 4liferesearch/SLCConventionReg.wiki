@@ -4,17 +4,13 @@
 
   - Inventory levels set and watched for decrement, 
 
-  - name badge used, 
-
   - watch cash rounding, 
 
   - distributor directed to PU Table, 
 
-  - iPod touch used. 
+  - iPod touch used for marking order "shipped" 
 
-  - After transaction – Watch for bin release, 
-
-  - Research already picked up order. 
+  - Research already picked up order, have someone go to PU to try and get the order a second time. 
 
 * ### Credit Card Order transaction from order to P/U, 
 
@@ -22,15 +18,11 @@
 
   - Inventory levels set and watched for decrement, 
 
-  - name badge used, 
-
   - directed to PU Table
 
-  - iPod touch used. 
+  - iPod touch used to mark order "Shipped" 
 
-  - After transaction - Watch for bin release, 
-
-  - Research already picked up order, have someone go to PU to try and get the order a second time. 
+  - Research already picked up order. 
 
 * ### Credit Card combined with AR Order transaction from order to P/U, 
 
@@ -38,13 +30,9 @@
 
   - Have Inventory levels set and watched for decrement, 
 
-  - name badge used, 
-
-  - directed to redline, red/blue bin set-up in place, 
-
   - iPod touch used. 
 
-  - After transaction - Watch for bin release, Research already picked up order. 
+  - Research already picked up order. 
 
 * ### Cash transaction from order to P/U, 
 
@@ -52,17 +40,11 @@
 
   - Inventory levels set and watched for decrement, 
 
-  - name badge used, 
-
   - watch rounding, 
 
   - directed to redline, 
 
-  - red/blue bin set-up in place,
-
   - iPod touch used. 
-
-  - After transaction – Watch for bin release, 
 
   - Research already picked up order.
 
