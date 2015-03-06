@@ -1,10 +1,10 @@
-Test Store Ordering through Pickup – Emphasis on IDM (Web Testing and Registration Testing the following week) 
+Test Store from Ordering through Pickup – Emphasis on IDM 
 
 Date: March 13th 
 
 Time: 10AM 
 
-Location: HQ back warehouse 
+Location: HQ Back Warehouse 
 
 Attending: Ty, Andy, Rick, Mike, Jaime, Ryan, Ross (provide Store Associates for testing), Jarrod, Jerry, Heather and Dustin (This list is not limiting-Bring who you need) 
 ______
@@ -73,8 +73,3 @@ ______
   - Laptop to monitor inventory on the fly 
 
   - Zone/Bin information provided to Andy
-
-* Ty
-  - Pickup Table names (numbers) that can be chosen by reps
-
-    * PU 1--5
