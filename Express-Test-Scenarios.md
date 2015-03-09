@@ -2,11 +2,9 @@
 
   - Inventory levels set and watched for decrement, 
 
-  - directed to redline, red/blue bin set-up in place, 
+  - Make sure all needed data in on the invoice sheet - PU Table, Pick data, Customer name etc.
 
-  - iPod touch used. 
-
-  - After transaction - Watch for bin release, 
+  - Pick the order
 
   - Research already picked up order, have someone go to PU to try and get the order a second time. 
 
@@ -15,14 +13,6 @@
   - order single and multiple items, 
 
   - Have Inventory levels set and watched for decrement, 
-
-  - name badge used, 
- 
-  - directed to blue line, red/blue bin set-up in place, 
-
-  - iPod touch used. 
-
-  - After transaction - Watch for bin release, Research already picked up order. 
 
 * ### Test Free and Discounted shipping. 
 
