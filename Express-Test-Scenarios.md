@@ -2,7 +2,7 @@
 
   - Inventory levels set and watched for decrement, 
 
-  - Make sure all needed data in on the invoice sheet - PU Table, Pick data, Customer name etc.
+  - Check printed invoice for bin location/tier info/zone info/pickup table info
 
   - Pick the order
 
@@ -11,6 +11,8 @@
 * ### Express Web Checkout Order transaction from order to P/U, 
   
   - order single and multiple items, 
+
+  - Check printed invoice for bin location/tier info/zone info/pickup table info
 
   - Have Inventory levels set and watched for decrement, 
 
