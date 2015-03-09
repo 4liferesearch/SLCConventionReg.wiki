@@ -4,14 +4,12 @@
 
 - 4Life Staff Simulate Pre-Registered Customer experience from start to finish, use second terminal for data input
 
-- Orchid Staff Simulate Un-Registered Customer experience from Start to finish
+- Work through a Registration Transfer
 
-- 4Life Staff Simulate Un-Registered Customer experience from Start to finish
+- Orchid Staff Simulate an Un-Registered Customer experience from Start to finish
 
-- Orchid Staff Simulate Un-Registered Customer experience from Start to finish, use second monitor for data input 
+- 4Life Staff Simulate an Un-Registered Customer experience from Start to finish
 
-- Test printed Barcode for readability -Have Lori or her team, begin printing Gold, Plat, President and HSAB Badges
-
-- Test iPad P/U
+- Have Lori or her team, begin printing Gold, Plat, President and HSAB Badges
 
 - Anything anyone else wants to test
