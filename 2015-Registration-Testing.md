@@ -8,7 +8,7 @@ Time: 10AM
 
 Location: HQN Back Warehouse 
 
-Attending: Ty, Andy, Rick, Mike, Doug, Ryan, Jaime, Lori 
+Attending: Ty, Andy, Rick, Mike, Doug, Ryan, Jaime, Lori, Susie
 
 Roles:
 
