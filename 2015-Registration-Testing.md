@@ -1,12 +1,12 @@
-LUse this a playground to print Platinum, Gold, President's Club and HSAB Badges. 
+Use this a playground to print Platinum, Gold, President's Club and HSAB Badges. 
 
 Also look at a configuration that will allow a second station for direct data entry by the Distributor for people who did not pre-register. 
 
-Date: Tuesday September 18th 
+Date: Tentative: Friday March 20th
 
-Time: 2PM 
+Time: 10AM 
 
-Location: HQ South (The small conference room behind the store) 
+Location: HQN Back Warehouse 
 
 Attending: Ty, Andy, Rick, Mike, Doug, Ryan, Jaime, Lori 
 
