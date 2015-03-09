@@ -1,10 +1,10 @@
 Test Web Ordering through Pickup – Emphasis on Web Site and Express Web Ordering 
 
-Date: Tuesday September 10th 
+Date: Friday March 13th 
 
 Time: 10AM 
 
-Location: South Jordan Building in the Old Training Room 
+Location: HQN Back Warehouse 
 
 Attending: Ty, Andy, Rick, Jason, Jarrod, Jerry, Heather and Keith (Inventory Control), Lynn, Nate, Nelson, Jake, Jon (Jaime, Ryan Optional) 
 ___
