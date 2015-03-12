@@ -1,59 +1,35 @@
 * ### Cash transaction from order to P/U, 
-
   - order single item products, 
-
   - Inventory levels set and watched for decrement, 
-
   - watch cash rounding, 
-
   - distributor directed to PU Table, 
-
   - iPod touch used for marking order "shipped" 
-
   - Research already picked up order, have someone go to PU to try and get the order a second time. 
-
   - Check printed invoice for bin location/tier info/zone info/pickup table info
 
 * ### Credit Card Order transaction from order to P/U, 
-
   - order packs, 
-
   - Inventory levels set and watched for decrement, 
-
   - directed to PU Table
-
   - iPod touch used to mark order "Shipped" 
-
   - Research already picked up order. 
-
   - Check printed invoice for bin location/tier info/zone info/pickup table info
 
 
 * ### Credit Card combined with AR Order transaction from order to P/U, 
-
   - order 12 packs, 
-
   - Have Inventory levels set and watched for decrement, 
-
   - iPod touch used. 
-
   - Research already picked up order. 
-
   - Check printed invoice for bin location/tier info/zone info/pickup table info
 
 
 * ### Cash transaction from order to P/U, 
-
   - order packs 
-
   - Inventory levels set and watched for decrement, 
-
   - watch rounding, 
-
   - iPod touch used. 
-
   - Research already picked up order.
-
   - Check printed invoice for bin location/tier info/zone info/pickup table info
 
 * ### Simulate Red Network Failure w/o notice (Mike) 
@@ -73,13 +49,10 @@
 * ### Anything anyone else wants to test 
 
 * ### Club 250 Sunglasses
-  
   - test multiples (i.e. 750 LP = 3 sunglasses) 
 
 * ### TF T-shirt promotion
-
   - only one per distributor
 
 * ### Logowear & Sales Aids
-
   - What tier should they be sent to?
