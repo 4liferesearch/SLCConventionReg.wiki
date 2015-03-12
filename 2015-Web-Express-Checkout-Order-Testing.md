@@ -20,7 +20,7 @@ ___
     - have a few test badges, 
   - PU Area Setup: PU printer with actual drivers, Laptop to simulate BU scenario if we lose iPod Touches 
 
-* Heather G./Keith R. 
+* Heather G. 
   - Have products in place with prices and starting counts. 
     - Have a machine ready to manipulate entries and watch decrementing. 
 
