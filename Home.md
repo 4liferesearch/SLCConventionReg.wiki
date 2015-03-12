@@ -12,4 +12,4 @@
 
 * # [Inventory Picking](Inventory Picking)
 
-* # [Product Tiers](Product Tiers)
+  ### [Product Tiers](Product Tiers)
