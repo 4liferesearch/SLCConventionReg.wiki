@@ -6,7 +6,7 @@ Time: 10AM
 
 Location: HQ Back Warehouse 
 
-Attending: Ty, Andy, Rick, Mike, Jaime, Ryan, Ross (provide Store Associates for testing), Jarrod, Jerry, Heather and Dustin (This list is not limiting-Bring who you need) (Users currently stored in dbo.ConventionUsers)
+Attending: Ty, Andy, Rick, Mike, Jaime, Ryan, Ross (provide Store Associates for testing), Jarrod, Jerry, Heather and Dustin (This list is not limiting-Bring who you need) (Users currently stored in dbo.ConventionUsers - set warehouse default to 4Life Events)
 ______
 ## Roles: 
 * Rick E.
