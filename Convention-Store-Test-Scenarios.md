@@ -79,3 +79,7 @@
 * ### TF T-shirt promotion
 
   - only one per distributor
+
+* ### Logowear & Sales Aids
+
+  - What tier should they be sent to?
