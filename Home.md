@@ -11,3 +11,5 @@
   ### [Test Scenarios](Registration Test Scenarios) 
 
 * # [Inventory Picking](Inventory Picking)
+
+* # [Product Tiers](Product Tiers)
