@@ -30,7 +30,6 @@ ___
 
 * Andrew W./Jason H. 
   - iPod Touches with P/U App installed, 
-  - Pin PU Web Portal ready with user access ready to go, 
   - have cashbox number range ready to go (1-100), 
 
 * Jarrod P./ Jerry T./Lynn N. 
