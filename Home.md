@@ -1,4 +1,4 @@
-* # [Setup Procedures](Setup-Procedures)
+* # [Setup Procedures](Setup-Procedure)
 
 * # [Convention Store Testing](2015 Convention Store Testing)
 
