@@ -42,14 +42,14 @@
 
 * ### Test Logo-wear-make sure all items have "ship-exclude" marked 
 
+* ### Logowear & Sales Aids
+  - What tier should they be sent to?
+
 * ### Club 250 Sunglasses
   - test multiples (i.e. 750 LP = 3 sunglasses) 
 
 * ### TF T-shirt promotion
   - only one per distributor
-
-* ### Logowear & Sales Aids
-  - What tier should they be sent to?
 
 * ### Reconcile cash drawer 
 
