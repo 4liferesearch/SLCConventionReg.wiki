@@ -4,5 +4,5 @@
 - Ensure warehouse is 4life events
 
 # On Site tests
-- Test Bin locations for all tier 1 products are correct (i.e. make sure A-5 really contains the associated product)
+- Ensure bin associations for all tier 1 products are correct (i.e. make sure A-5 really contains the associated product)
 
