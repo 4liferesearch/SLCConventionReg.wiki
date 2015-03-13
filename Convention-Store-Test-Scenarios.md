@@ -5,16 +5,15 @@
   - distributor directed to PU Table, 
   - iPod touch used for marking order "shipped" 
   - Research already picked up order, have someone go to PU to try and get the order a second time. 
-  - Check printed invoice for bin location/tier info/zone info/pickup table info
+  - Check printed invoice for bin tier - zone - pickup table info
 
 * ### Credit Card Order transaction from order to P/U, 
   - order packs, 
   - Inventory levels set and watched for decrement, 
-  - directed to PU Table
+  - distributor directed to PU Table
   - iPod touch used to mark order "Shipped" 
   - Research already picked up order. 
-  - Check printed invoice for bin location/tier info/zone info/pickup table info
-
+  - Check printed invoice for bin tier - zone - pickup table info
 
 * ### Credit Card combined with AR Order transaction from order to P/U, 
   - order 12 packs, 
@@ -22,7 +21,6 @@
   - iPod touch used. 
   - Research already picked up order. 
   - Check printed invoice for bin location/tier info/zone info/pickup table info
-
 
 * ### Cash transaction from order to P/U, 
   - order packs 
@@ -42,11 +40,7 @@
 
 * ### Do a return with part of an above listed cash order. Watch rounding. 
 
-* ### Test Logo-wear-make sure all items have ship-exclude marked 
-
-* ### Reconcile cash drawer 
-
-* ### Anything anyone else wants to test 
+* ### Test Logo-wear-make sure all items have "ship-exclude" marked 
 
 * ### Club 250 Sunglasses
   - test multiples (i.e. 750 LP = 3 sunglasses) 
@@ -56,3 +50,7 @@
 
 * ### Logowear & Sales Aids
   - What tier should they be sent to?
+
+* ### Reconcile cash drawer 
+
+* ### Anything anyone else wants to test 
