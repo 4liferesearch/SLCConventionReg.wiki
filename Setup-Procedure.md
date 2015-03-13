@@ -2,4 +2,6 @@
 
 - Input cashbox and printer (attached to monitor) when signing in
 - Ensure warehosue is 4life events
-- 
+
+# On Site tests
+- Test Bin locations for all tier 1 products to make sure A-5 is really what it's assiged to be
