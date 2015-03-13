@@ -25,7 +25,6 @@ ______
 
 * Heather J.
   - Have products in place with prices and starting counts.
-
   - Have a machine ready to manipulate entries and watch decrementing. 
 
 * Mike S. 
