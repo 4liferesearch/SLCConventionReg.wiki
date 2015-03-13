@@ -19,6 +19,7 @@ ___
     - Monitors, 
     - have a few test badges, 
   - PU Area Setup: PU printer with actual drivers, Laptop to simulate BU scenario if we lose iPod Touches 
+  - Printer setup on web services box
 
 * Heather G. 
   - Have products in place with prices and starting counts. 
@@ -28,7 +29,9 @@ ___
   - Simulate network including Red and Blue wireless, switches and firewall, use actual convention IP ranges. 
 
 * Andrew W./Jason H. 
-  - iPod Touches with P/U App installed, Pin PU Web Portal ready with user access ready to go, have cashbox number range ready to go (1-100), Inventory pull setup to use red and blue bins, 
+  - iPod Touches with P/U App installed, 
+  - Pin PU Web Portal ready with user access ready to go, 
+  - have cashbox number range ready to go (1-100), 
 
 * Jarrod P./ Jerry T./Lynn N. 
   - Bring iPods you have in your hands, laptop to monitor inventory on the fly 
