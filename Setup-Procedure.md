@@ -1,6 +1,7 @@
 # Setup Procedures
 
 - Input cashbox and printer (attached to monitor) when signing in
+![login_screen](http://www.4life.com/images/media/MediaUpload_other_20150313014850.png )
 - Ensure warehouse is 4life events
 
 # On Site tests
