@@ -26,7 +26,9 @@ ___
     - Have a machine ready to manipulate entries and watch decrementing. 
 
 * Mike S. 
-  - Simulate network including Red and Blue wireless, switches and firewall, use actual convention IP ranges. 
+  - Simulate network including Red and Blue wireless, 
+  - switches and firewall
+    + use actual convention IP ranges. 
 
 * Andrew W./Jason H. 
   - iPod Touches with P/U App installed, 
