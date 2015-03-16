@@ -6,18 +6,18 @@ Time: 11AM
 
 Location: HQN Back Warehouse 
 
-Attending: Ty, Andy, Rick, Jason, Jarrod, Jerry, Andrew F., Heather and Keith (Inventory Control), Lynn Nate, Nelson, Jake, Jon (Jaime, Ryan Optional) 
+Attending: Ty, Andy, Rick, Jason, Jarrod, Jerry, Andrew F., Heather and Keith (Inventory Control), Lynn Nate, Nelson, Jake, Jon (Jaime, Ryan Optional), Bring anyone you feel you need
 ___
 ### Roles: 
 
 * Rick E. 
   - Setup: Convert the Store setups from the 9/5/13 store tests to Web stations 
   - Test Area Hardware Setup including:
-    - thin clients
-    - Surfing Restrictions
-    - Printers (configured through the network, setup as convention)
-    - Monitors 
-  - Express PU Area Setup: PU printer with actual drivers setup on web services box
+   - thin clients
+   - Surfing Restrictions
+  - Printers (configured through the network, setup as convention)
+   - Monitors 
+  - Express PU Area Setup: PU Actual Convention Printer with drivers setup on web services box
 
 * Heather G. 
   - Have products in place with prices and starting counts. 
