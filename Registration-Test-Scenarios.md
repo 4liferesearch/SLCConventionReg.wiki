@@ -1,4 +1,4 @@
-- Test Software Load, Printing, ***??Credit Card Swipe, 
+- Test Software Load, Printing 
 
 - Orchid Staff Simulate Pre-Registered Customer experience from Start to finish 
 
