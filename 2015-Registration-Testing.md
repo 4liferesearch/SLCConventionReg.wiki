@@ -23,4 +23,7 @@ Mike S.
 Andrew W. 
   - Have completed web services in place for Orchid, iPod Touch for bar code readability Testing
 
+Ty R. 
+  - Bring Badge Stock
+
 
