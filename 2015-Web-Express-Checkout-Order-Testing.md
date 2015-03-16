@@ -1,12 +1,12 @@
 Test Web Ordering through Pickup – Emphasis on Web Site and Express Web Ordering 
 
-Date: Friday March 13th 
+Date: Tuesday February 17th 
 
-Time: 10AM 
+Time: 11AM 
 
 Location: HQN Back Warehouse 
 
-Attending: Ty, Andy, Rick, Jason, Jarrod, Jerry, Andrew F., Heather and Keith (Inventory Control), Lynn, Nate, Nelson, Jake, Jon (Jaime, Ryan Optional) 
+Attending: Ty, Andy, Rick, Jason, Jarrod, Jerry, Andrew F., Heather and Keith (Inventory Control), Lynn Nate, Nelson, Jake, Jon (Jaime, Ryan Optional) 
 ___
 ### Roles: 
 
