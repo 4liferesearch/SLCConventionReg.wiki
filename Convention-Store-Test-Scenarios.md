@@ -1,3 +1,5 @@
+* ### We need to test all products, however, we also need to make sure that we test as if it's tuesday, when new products haven't been released
+
 * ### Cash transaction from order to P/U, 
   - order single item products, 
   - Inventory levels set and watched for decrement, 
@@ -54,3 +56,4 @@
 * ### Reconcile cash drawer 
 
 * ### Anything anyone else wants to test 
+
