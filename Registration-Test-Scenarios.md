@@ -1,5 +1,5 @@
 
-Orchid and IT will arrive at 9:30AM
+Orchid and IT will arrive at 9:30AM, March 17th, 2015 in the back warehouse convention testing area
 - Orchid will teach IT (Doug has Point, Martin and Ian as BU) system setup, user configuration etc at 9:30
 - Orchid will train Ross and his area leads beginning at 10:00 AM (Lori, Martin, Ian as well)
 - Ross will have Nancy U, Maria H. and I would love one more for Onsite and Name Transfers
