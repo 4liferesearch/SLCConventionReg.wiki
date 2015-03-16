@@ -14,8 +14,6 @@ We will then perform/practice each of the main transaction types.
 - Orchid Staff Simulates Badge PU Pre-Registered Customer experience from Start to finish
 - 4Life Staff Simulates Badge PU Pre-Registered Customer experience from start to finish
 
-We will print Staff and VIP badges at the end of the session - We will identify a few key people to be familiar with printing batches. (Natalie will supply the names)
-
 Afterward we will arrange final details of Orchid’s role at convention with Ross/Ryan and Susie before she leaves
 (Probably something like this…)
 - Discuss Cash Box use, will each station have one or a select few, reconciliation, set amt. back to $500
@@ -26,3 +24,6 @@ Afterward we will arrange final details of Orchid’s role at convention with Ro
 - Each of the remaining 3 will be responsible for 2 “U”s
 - One member of Orchid’s Staff will remain until 9:00PM, close of registration on Wednesday
 - Orchid will have 1 person arrive onsite on Thursday day at 6:45AM until Registration closes (10-11AM)
+
+At a Later Date - After March 31st
+- We will print Staff and VIP badges at the end of the session - We will identify a few key people to be familiar with printing batches. We will print these from the final Orchid DB. We will discuss Date and Time. We will talk about pre-printing some of our International Markets.
