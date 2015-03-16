@@ -30,6 +30,12 @@ Orchid and IT will arrive at 9:30AM
 	Orchid will train Ross and his area leads beginning at 10:00 AM (Lori, Martin, Ian as well)
 	Ross will have Nancy U, Maria H. and I would love one more for Onsite and Name Transfers
 
+We will then perform/practice each of the main transaction types. 
+	Onsite Registration w/CC
+	Onsite Registration w/Cash (Discussion - Where will we have Cash boxes?)
+	Name Transfer (Is there a fee?)
+	Badge Pick-Up
+
 We will print Staff and VIP badges at the end of the session - We will identify a few key people to be familiar with printing batches. (Natalie will supply the names)
 
 Afterward we will arrange final details of Orchid’s role at convention with Ross/Ryan and Susie before she leaves
