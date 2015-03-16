@@ -1,7 +1,3 @@
-Use this a playground to print Platinum, Gold, President's Club and HSAB Badges. 
-
-Also look at a configuration that will allow a second station for direct data entry by the Distributor for people who did not pre-register. 
- 
 Date: TuesdayMarch 17th
 
 Time: 10AM (IT at 9:30)
@@ -21,4 +17,9 @@ Mike S.
 Ty R. 
   - Bring Badge Stock
 
+Natalie S.
+  - List of names for Staff Badges, Guests etc.
+
+Jann S.
+  - List of VIP Badges to print
 
