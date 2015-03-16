@@ -13,15 +13,10 @@ Attending: Ty, Andy, Rick, Mike, Doug, Ryan, Jaime, Lori, Susie, Ross, Ian, Jude
 Roles:
 
 Rick E. 
-  - Setup: Convert the Store setups to registration stations 
-  - Test Area Hardware Setup needs to including both thin clients and Laptops, actual registration printers, 
-    - use the desk to simulate walk in registration with terminal for Direct data entry by the distributors. 
+  - Test Area Hardware Setup needs to including both CPUs,and Laptops for Badge PU and thin clients for onsite registration, use actual registration printers.
 
 Mike S. 
   - Simulate network, observe, be aware of potential latency issues we may see during convention 
-
-Andrew W. 
-  - Have completed web services in place for Orchid, iPod Touch for bar code readability Testing
 
 Ty R. 
   - Bring Badge Stock
