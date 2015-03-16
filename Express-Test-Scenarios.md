@@ -1,5 +1,5 @@
 * ### Web Order transaction from order to P/U, order packs, 
-  - Inventory levels set and watched for decrement, 
+  - Inventory levels set and watched for decrement
   - Check printed invoice for bin location/tier info/zone info/pickup table info
   - Pick the order
   - Research already picked up order, have someone go to PU to try and get the order a second time. 
@@ -15,7 +15,7 @@
   - Check printed invoice for bin location/tier info/zone info/pickup table info
   - Have Inventory levels set and watched for decrement, 
 
-* ### Test Free and Discounted shipping. 
+* ### Test Free and Discounted shipping. (From the main Website)
 
 * ### Test inventory item sellout. 
 
