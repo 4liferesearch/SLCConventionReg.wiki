@@ -6,33 +6,30 @@ Time: 10AM
 
 Location: HQN Back Warehouse 
 
-Attending: Ty, Andy, Rick, Jason, Jarrod, Jerry, Heather and Keith (Inventory Control), Lynn, Nate, Nelson, Jake, Jon (Jaime, Ryan Optional) 
+Attending: Ty, Andy, Rick, Jason, Jarrod, Jerry, Andrew F., Heather and Keith (Inventory Control), Lynn, Nate, Nelson, Jake, Jon (Jaime, Ryan Optional) 
 ___
 ### Roles: 
 
 * Rick E. 
   - Setup: Convert the Store setups from the 9/5/13 store tests to Web stations 
   - Test Area Hardware Setup including:
-    - thin clients, 
-    - Proxy Setup to control available content, 
-    - printers (configured through the network, setup as convention), 
-    - Monitors, 
-    - have a few test badges, 
-  - PU Area Setup: PU printer with actual drivers, Laptop to simulate BU scenario if we lose iPod Touches 
-  - Printer setup on web services box
+    - thin clients
+    - Surfing Restrictions
+    - Printers (configured through the network, setup as convention)
+    - Monitors 
+  - Express PU Area Setup: PU printer with actual drivers setup on web services box
 
 * Heather G. 
   - Have products in place with prices and starting counts. 
-    - Have a machine ready to manipulate entries and watch decrementing. 
+    - Have a machine ready to manipulate entries and watch decrementing
 
-* Mike S. 
-  - Simulate network including Red and Blue wireless, 
+* Mike S.  
   - switches and firewall
     + use actual convention IP ranges. 
 
-* Andrew W./Jason H. 
-  - iPod Touches with P/U App installed, 
-  - have cashbox number range ready to go (1-100), 
+* Andrew W./Jason H.  
+  - Invoice sheet ready to go with PU Table, Zones, Bins, Tiers etc.
 
 * Jarrod P./ Jerry T./Lynn N. 
-  - Bring iPods you have in your hands, laptop to monitor inventory on the fly 
+  - Laptop to monitor inventory on the fly 
+  - Staff to Pick Orders
