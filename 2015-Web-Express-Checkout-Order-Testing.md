@@ -16,7 +16,7 @@ ___
   - Test Area Hardware Setup including:
    - thin clients
    - Surfing Restrictions
-  - Printers (configured through the network, setup as convention)
+  - Printers  (configured through the network, we need the actual printer and Drivers to be used at Convention)
    - Monitors 
   - Express PU Area Setup: PU Actual Convention Printer with drivers setup on web services box
 
