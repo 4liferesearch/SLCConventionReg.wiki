@@ -1,6 +1,6 @@
 Test Store from Ordering through Pickup – Emphasis on IDM 
 
-Date: March 13th 
+Date: Friday, March 13th 
 
 Time: 10AM 
 
