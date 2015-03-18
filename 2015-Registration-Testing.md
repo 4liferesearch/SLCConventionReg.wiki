@@ -1,4 +1,4 @@
-Date: TuesdayMarch 17th
+Date: Tuesday March 17th
 
 Time: 10AM (IT at 9:30)
 
