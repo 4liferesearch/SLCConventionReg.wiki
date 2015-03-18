@@ -1,6 +1,7 @@
 Test Web Ordering through Pickup – Emphasis on Web Site and Express Web Ordering 
 
-Date: Tuesday February 17th 
+Date: Tuesday March 17th
+Re-Test Date: Friday March 20th
 
 Time: 11AM 
 
