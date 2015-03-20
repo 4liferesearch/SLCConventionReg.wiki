@@ -18,6 +18,4 @@
 
 * Test inventory item sellout
 
-* Do a return from a web order with part of an above listed order
-
 * Anything anyone else wants to test
